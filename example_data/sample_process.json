@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "case_id": "1",
+      "activity": "Start",
+      "timestamp": "2024-01-01T09:00:00",
+      "resource": "System"
+    },
+    {
+      "case_id": "1",
+      "activity": "Submit Application",
+      "timestamp": "2024-01-01T09:15:00",
+      "resource": "User_A"
+    },
+    {
+      "case_id": "1",
+      "activity": "Review Application",
+      "timestamp": "2024-01-01T10:30:00",
+      "resource": "Reviewer_1"
+    },
+    {
+      "case_id": "1",
+      "activity": "Approve",
+      "timestamp": "2024-01-01T11:00:00",
+      "resource": "Manager_1"
+    },
+    {
+      "case_id": "1",
+      "activity": "End",
+      "timestamp": "2024-01-01T11:05:00",
+      "resource": "System"
+    },
+    {
+      "case_id": "2",
+      "activity": "Start",
+      "timestamp": "2024-01-01T09:30:00",
+      "resource": "System"
+    },
+    {
+      "case_id": "2",
+      "activity": "Submit Application",
+      "timestamp": "2024-01-01T09:45:00",
+      "resource": "User_B"
+    },
+    {
+      "case_id": "2",
+      "activity": "Review Application",
+      "timestamp": "2024-01-01T11:00:00",
+      "resource": "Reviewer_2"
+    },
+    {
+      "case_id": "2",
+      "activity": "Reject",
+      "timestamp": "2024-01-01T11:30:00",
+      "resource": "Manager_1"
+    },
+    {
+      "case_id": "2",
+      "activity": "End",
+      "timestamp": "2024-01-01T11:35:00",
+      "resource": "System"
+    }
+  ]
+}
